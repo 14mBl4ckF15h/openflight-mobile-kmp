@@ -264,6 +264,15 @@ struct SettingsContent: View {
                 Label("Camera", systemImage: "camera")
             }
             .accessibilityIdentifier("settings.openCamera")
+            #if DEBUG
+            // Swing camera Phase 0 spike (throwaway).
+            NavigationLink {
+                SwingSpikeView().toolbar(.hidden, for: .tabBar)
+            } label: {
+                Label("Swing camera test", systemImage: "figure.golf")
+            }
+            .accessibilityIdentifier("settings.openSwingSpike")
+            #endif
         } header: {
             header("TOOLS")
         }

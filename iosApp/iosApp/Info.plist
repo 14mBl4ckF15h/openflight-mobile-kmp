@@ -18,6 +18,10 @@
 	</dict>
 	<key>NSLocalNetworkUsageDescription</key>
 	<string>OpenFlight connects to your Raspberry Pi on this network to receive shot data over Wi-Fi.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>OpenFlight records your swing with the camera and saves a short clip of each shot.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>OpenFlight listens for the sound of impact to find it in your swing video.</string>
 	<key>NSMotionUsageDescription</key>
 	<string>OpenFlight uses motion sensors to measure and calibrate the TI radar mount angle.</string>
 	<!-- DM Serif Display (headings) and Outfit (body), the same OFL fonts as Android's
